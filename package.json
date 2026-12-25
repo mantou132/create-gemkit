@@ -1,6 +1,6 @@
 {
   "name": "create-gemkit",
-  "version": "0.2.0",
+  "version": "0.2.5",
   "description": "Create a gemkit app",
   "keywords": [
     "gem",
@@ -18,7 +18,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@mantou/gemkit": "^0.2.0"
+    "@mantou/gemkit": "^0.2.5"
   },
   "author": "mantou132",
   "license": "MIT",

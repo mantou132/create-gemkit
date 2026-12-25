@@ -1,4 +1,4 @@
 #!/usr/bin/env node
-import { init } from '@mantou/gemkit/init';
+import { runInit } from '@mantou/gemkit/init';
 
-init(process.argv[2]);
+runInit(process.argv.slice(2));
